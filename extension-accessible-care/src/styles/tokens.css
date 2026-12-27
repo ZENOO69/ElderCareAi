@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --ext-canvas: #F2F8F6;
+  --ext-surface: #FFFFFF;
+  --ext-surface-muted: #EAF3F0;
+  --ext-text-navy: #102F3D;
+  --ext-text-secondary: #2B4C5B;
+  --ext-brand-teal: #00695C;
+  --ext-brand-teal-hover: #004D40;
+  --ext-brand-soft: #E0F2EE;
+  --ext-emergency-red: #B42332;
+  --ext-emergency-red-hover: #8E1824;
+  --ext-warning-amber: #8A3F00;
+  --ext-warning-soft: #FFF4E5;
+  --ext-success-green: #146334;
+  --ext-success-soft: #E8F7EE;
+  --ext-border: #C4D6D2;
+  --ext-border-strong: #58747D;
+  --ext-focus-ring: #004D40;
+}
+
+.ext-root {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--ext-canvas);
+  color: var(--ext-text-navy);
+  min-height: 100vh;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+.ext-root.ext-high-contrast {
+  --ext-canvas: #FFFFFF;
+  --ext-surface: #FFFFFF;
+  --ext-surface-muted: #E8EEF0;
+  --ext-text-navy: #000000;
+  --ext-text-secondary: #102F3D;
+  --ext-brand-teal: #004D40;
+  --ext-border: #102F3D;
+  --ext-border-strong: #000000;
+  --ext-focus-ring: #000000;
+}
+
+.ext-root *:focus-visible {
+  outline: 3px solid var(--ext-focus-ring);
+  outline-offset: 2px;
+}
+
+.ext-touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+.ext-urgent-target {
+  min-height: 56px;
+  min-width: 56px;
+}
+
+.ext-scale-elder {
+  font-size: 1.1875rem;
+  line-height: 1.65;
+}
+
+.ext-scale-large {
+  font-size: 1.3125rem;
+  line-height: 1.7;
+}
+
+.ext-switch-active {
+  box-shadow: 0 0 0 4px #B42332, 0 0 0 8px #FFFFFF;
+  border-color: #B42332 !important;
+}
+
+.ext-reduced-motion *,
+.ext-reduced-motion *::before,
+.ext-reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

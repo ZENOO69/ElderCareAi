@@ -1,0 +1,27 @@
+--- a/firestore.rules
++++ b/firestore.rules
+@@ -28,6 +28,12 @@ service cloud.firestore {
+       );
+     }
+ 
++    function isScopedCaretaker(householdId) {
++      return belongsToHousehold(householdId) &&
++        isActiveMemberDoc(householdId) &&
++        get(memberPath(householdId, request.auth.uid)).data.role == 'caretaker';
++    }
++
+     match /user_accounts/{accountId} {
+       allow read: if isSignedIn() && (
+         resource.data.firebase_uid == request.auth.uid ||
+@@ -64,6 +70,11 @@ service cloud.firestore {
+       match /record_book/{recordId} {
+         allow read: if isCaregiver(householdId);
+         allow write: if false;
++      }
++
++      match /invitations/{code} {
++        allow read: if isCaregiver(householdId);
++        allow write: if false;
+       }
+ 
+       match /emergencies/{emergencyId} {

@@ -1,0 +1,21 @@
+--- a/web/src/App.tsx
++++ b/web/src/App.tsx
+@@ -14,6 +14,8 @@ import { LoginPage } from '@/pages/public/LoginPage';
+ import { NotFoundPage } from '@/pages/public/NotFoundPage';
+ import { RegisterPage } from '@/pages/public/RegisterPage';
+ 
++const ENABLE_EXT = import.meta.env.VITE_ENABLE_ACCESSIBLE_EXTENSION === 'true';
++
+ const OnboardingPage = React.lazy(() =>
+   import('@/pages/OnboardingPage').then((m) => ({ default: m.OnboardingPage })),
+ );
+@@ -145,6 +147,9 @@ export function AppRoutes() {
+           <Route path="/caregiver" element={<CaregiverRoute><TodayView /></CaregiverRoute>} />
+           <Route path="/today" element={<CaregiverRoute><TodayView /></CaregiverRoute>} />
+           <Route path="/handovers" element={<CaregiverRoute><HandoversView /></CaregiverRoute>} />
++          {ENABLE_EXT && (
++            <Route path="/accessible-tools" element={<CaregiverRoute><React.Suspense fallback={<PageFallback />}><SettingsPage /></React.Suspense></CaregiverRoute>} />
++          )}
+ 
+           <Route path="/settings" element={<SettingsPage />} />
+           <Route path="/showcase" element={<ShowcasePage />} />

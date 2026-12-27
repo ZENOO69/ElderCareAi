@@ -1,0 +1,992 @@
+﻿[
+    {
+        "path":  ".gitignore",
+        "length":  390,
+        "sha256":  "F2341FDDF78D23EDB3039A1E140F7250CED46C7015E433D5D8710F180222A5C9",
+        "mtimeUtc":  "2026-12-20T00:15:50.4637719Z"
+    },
+    {
+        "path":  ".vscode\\settings.json",
+        "length":  131,
+        "sha256":  "3798927EDBEF424F6B92764F8D36F329AEC5AEC27988F49B1297BBECA720BFC7",
+        "mtimeUtc":  "2026-12-19T12:49:46.0941201Z"
+    },
+    {
+        "path":  "backend\\.env",
+        "length":  636,
+        "sha256":  "A9D21F3BDB5915A74B76E06AD445FC85346911EBC98104988025C41D2D6C4664",
+        "mtimeUtc":  "2026-12-19T14:58:50.5308920Z"
+    },
+    {
+        "path":  "backend\\.env.example",
+        "length":  630,
+        "sha256":  "2A226D40E62C92854C3018865BC5ADAE7069EB9F24E7521F9F8D291EB040DD56",
+        "mtimeUtc":  "2026-12-19T23:23:55.5798089Z"
+    },
+    {
+        "path":  "backend\\.env.production.local",
+        "length":  2890,
+        "sha256":  "F8B915272387546875815480909867E74B79C4528F9D288FC761FD481813B239",
+        "mtimeUtc":  "2026-12-27T16:31:43.3344313Z"
+    },
+    {
+        "path":  "backend\\alembic.ini",
+        "length":  546,
+        "sha256":  "9696C7B5623244FEBEF76CF704A3F087FCC1F752977BF5830899B199A507CB94",
+        "mtimeUtc":  "2026-12-19T11:23:00.2344489Z"
+    },
+    {
+        "path":  "backend\\alembic\\env.py",
+        "length":  1211,
+        "sha256":  "C490D2392A7CFA03BA17FBAC2EDEAE3A63C75B40F636EDEAE92C8B9E63E5CD0F",
+        "mtimeUtc":  "2026-12-19T23:47:39.6478685Z"
+    },
+    {
+        "path":  "backend\\alembic\\script.py.mako",
+        "length":  468,
+        "sha256":  "114D2C8DAF1106848CE42D0C5F13A4D0056EC4205DFC568999D988C131BB8C54",
+        "mtimeUtc":  "2026-12-19T11:21:45.7397866Z"
+    },
+    {
+        "path":  "backend\\alembic\\versions\\0001_initial_schema.py",
+        "length":  4589,
+        "sha256":  "0B1D240B7F068A0A169E61CCEB550EBB5EBF301B4EBA4A74511020C6090B7CA7",
+        "mtimeUtc":  "2026-12-19T14:58:50.5459019Z"
+    },
+    {
+        "path":  "backend\\alembic\\versions\\0002_user_accounts_and_profiles.py",
+        "length":  2671,
+        "sha256":  "EFAF1B6D3952AB83A8F0167657D84009EFCBBF2D5EF16A666B8AD7924B3B2690",
+        "mtimeUtc":  "2026-12-19T14:58:50.5478890Z"
+    },
+    {
+        "path":  "backend\\alembic\\versions\\0003_emergency_and_access.py",
+        "length":  3589,
+        "sha256":  "BE68AF061781B4E730EC5B37542B6261FEF6DF53174ED0C8F2C8F3BAB05CA729",
+        "mtimeUtc":  "2026-12-19T14:58:50.5519040Z"
+    },
+    {
+        "path":  "backend\\alembic\\versions\\0004_gps_medical_escalation.py",
+        "length":  3747,
+        "sha256":  "9D716F45BE3755B5D78A87D6299A556873DDF3411AAE01B9FBAE805DAC213771",
+        "mtimeUtc":  "2026-12-19T23:49:49.5069840Z"
+    },
+    {
+        "path":  "backend\\alembic\\versions\\0005_task_sync_fields.py",
+        "length":  1953,
+        "sha256":  "92B4CCA25C755C5B6C85AA2F83B931012BDEBDDEE069E836EB64E247ECBE3B59",
+        "mtimeUtc":  "2026-12-20T03:51:06.5678257Z"
+    },
+    {
+        "path":  "backend\\app\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5519040Z"
+    },
+    {
+        "path":  "backend\\app\\api\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5548881Z"
+    },
+    {
+        "path":  "backend\\app\\api\\chat_routes.py",
+        "length":  2005,
+        "sha256":  "766D93681AAA3260F756325E8B4BD975DC62178829DCD1A1A9270601AD60859E",
+        "mtimeUtc":  "2026-12-19T23:47:39.6146516Z"
+    },
+    {
+        "path":  "backend\\app\\api\\emergency_routes.py",
+        "length":  7560,
+        "sha256":  "9DF63ECF29B5482BBC394A98BDAB554AA519B84CAB556A87172116F84BE5BE3F",
+        "mtimeUtc":  "2026-12-19T23:18:12.3993572Z"
+    },
+    {
+        "path":  "backend\\app\\api\\v1\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5548881Z"
+    },
+    {
+        "path":  "backend\\app\\api\\v1\\routes.py",
+        "length":  23545,
+        "sha256":  "41E245EDA45EBC3C3BFBAF2A7AE1BA2D3B7F17A10F7C3E3BD78B8E07568296F4",
+        "mtimeUtc":  "2026-12-20T03:52:08.6378859Z"
+    },
+    {
+        "path":  "backend\\app\\core\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5688904Z"
+    },
+    {
+        "path":  "backend\\app\\core\\config.py",
+        "length":  5009,
+        "sha256":  "9E5CFEA17C8F99230B28C92D771B5AA99A3867032E904F9915C9168AE8166DAB",
+        "mtimeUtc":  "2026-12-19T23:48:56.4914423Z"
+    },
+    {
+        "path":  "backend\\app\\core\\rate_limit.py",
+        "length":  1620,
+        "sha256":  "D9B8CB2B1F41479457B1B8060B664DB8B83BB8326492BB8EF5DF3EE47426D839",
+        "mtimeUtc":  "2026-12-19T23:15:13.4485647Z"
+    },
+    {
+        "path":  "backend\\app\\core\\security.py",
+        "length":  5121,
+        "sha256":  "CE3C17F41355F49D792703C5D93068B74096BDF567CF3E05E9A8E9416FEF3AB5",
+        "mtimeUtc":  "2026-12-19T14:58:50.5748881Z"
+    },
+    {
+        "path":  "backend\\app\\db\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5758884Z"
+    },
+    {
+        "path":  "backend\\app\\db\\models.py",
+        "length":  14257,
+        "sha256":  "216B96A0970775FE467E11CA51ACD1BC00B3BB87EB6BA14B161D881C3E2C8C99",
+        "mtimeUtc":  "2026-12-20T03:51:06.5012269Z"
+    },
+    {
+        "path":  "backend\\app\\db\\seed.py",
+        "length":  3597,
+        "sha256":  "3D96653A442DF40ADB886FDC22F9A4D22F0610D71511EBDFD9BDF25AC50B3279",
+        "mtimeUtc":  "2026-12-19T14:58:50.5878889Z"
+    },
+    {
+        "path":  "backend\\app\\db\\session.py",
+        "length":  1476,
+        "sha256":  "F5E2FFA1758C7FDD4E7D4F311064EEB6427FBC1BD99E9D12FE6AD7DCE6167C93",
+        "mtimeUtc":  "2026-12-20T02:40:16.8177983Z"
+    },
+    {
+        "path":  "backend\\app\\main.py",
+        "length":  5524,
+        "sha256":  "4FABAE27BBE3E98865DBC642ADAEC25DDCFEC0777F026EAAC5340A11CC097C65",
+        "mtimeUtc":  "2026-12-20T03:51:06.5314876Z"
+    },
+    {
+        "path":  "backend\\app\\schemas\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5898894Z"
+    },
+    {
+        "path":  "backend\\app\\schemas\\care.py",
+        "length":  17354,
+        "sha256":  "F0B35BB0CDE0B494527ECCA0B9610EC04D155F1E0E3C929283DA63EE705A8E11",
+        "mtimeUtc":  "2026-12-20T03:51:06.5976268Z"
+    },
+    {
+        "path":  "backend\\app\\services\\__init__.py",
+        "length":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "mtimeUtc":  "2026-12-19T14:58:50.5990675Z"
+    },
+    {
+        "path":  "backend\\app\\services\\account_service.py",
+        "length":  25097,
+        "sha256":  "B521464DCEDF85DC06DE57CA2BB67C59637082BBDA96992F467199E8630CABB1",
+        "mtimeUtc":  "2026-12-20T03:51:39.8983006Z"
+    },
+    {
+        "path":  "backend\\app\\services\\assistant_service.py",
+        "length":  27813,
+        "sha256":  "67FF08F9753D49F4995BCE54A4388B12AB352408D834E0602172E7D98CBAC70F",
+        "mtimeUtc":  "2026-12-20T00:37:02.1681461Z"
+    },
+    {
+        "path":  "backend\\app\\services\\auth.py",
+        "length":  7555,
+        "sha256":  "2180523C9D91E7F4856F30F14DBF2770A6CAA7D514717EFEC6986A2F319FD537",
+        "mtimeUtc":  "2026-12-20T02:40:16.7966726Z"
+    },
+    {
+        "path":  "backend\\app\\services\\care_service.py",
+        "length":  30982,
+        "sha256":  "00B0795FF64D3DC4883CD675E8EBE9BBE6C5E8D30A17B06F2907A56F3D1A979C",
+        "mtimeUtc":  "2026-12-20T03:52:08.5931031Z"
+    },
+    {
+        "path":  "backend\\app\\services\\emergency_service.py",
+        "length":  46092,
+        "sha256":  "EAC7D0C519F3D44CE2EF67E5DAA367A2C3FCF1CD203CBA76EE00DF4171D4D3B0",
+        "mtimeUtc":  "2026-12-19T23:49:36.3211472Z"
+    },
+    {
+        "path":  "backend\\app\\services\\firebase_service.py",
+        "length":  16736,
+        "sha256":  "1846C9604926630C08C02339710BF4E3461CA73BB1B345F2FBD071A79ED662AB",
+        "mtimeUtc":  "2026-12-20T03:51:39.8620949Z"
+    },
+    {
+        "path":  "backend\\app\\services\\sos_service.py",
+        "length":  5257,
+        "sha256":  "75603364A60F34906E5E72CA710993CADC0262AA62010C37558C764209AFFC93",
+        "mtimeUtc":  "2026-12-19T14:58:50.6670528Z"
+    },
+    {
+        "path":  "backend\\app\\services\\time_service.py",
+        "length":  2544,
+        "sha256":  "2BC458D50851BF7FDAA2CB3011A84C748F5A5B053372F9221B1D522BB2DFBF43",
+        "mtimeUtc":  "2026-12-19T14:58:50.6691586Z"
+    },
+    {
+        "path":  "backend\\caresetu.db",
+        "length":  307200,
+        "sha256":  "D07351D063E04E7DC31D4BD26ED73DB7FDE5F66E5867C01E24DC15D3E953C1C9",
+        "mtimeUtc":  "2026-12-20T01:44:16.0379814Z"
+    },
+    {
+        "path":  "backend\\export_openapi.py",
+        "length":  338,
+        "sha256":  "6DD23965113E0B3F25F5EC48F54ACF3BCC199F06FD7DC6B7D5B710E42E63435E",
+        "mtimeUtc":  "2026-12-19T14:58:50.5388898Z"
+    },
+    {
+        "path":  "backend\\main.py",
+        "length":  44,
+        "sha256":  "406EFD77DE4663AA9B0DD4B1A1E8B86C03F21769948183F1D90954C2044E24E1",
+        "mtimeUtc":  "2026-12-19T23:15:13.3964579Z"
+    },
+    {
+        "path":  "backend\\openapi.json",
+        "length":  251060,
+        "sha256":  "02597BFF31095C8D3E226E5760613805D88A680A9427C88ECC752A8601BA80D7",
+        "mtimeUtc":  "2026-12-20T03:53:06.6618069Z"
+    },
+    {
+        "path":  "backend\\pyproject.toml",
+        "length":  67,
+        "sha256":  "E8C4628ED8F1F109ED9455DFF39A67374C0711C7E24E6A5114517ABE41FB61DB",
+        "mtimeUtc":  "2026-12-19T11:21:58.5159850Z"
+    },
+    {
+        "path":  "backend\\requirements.txt",
+        "length":  306,
+        "sha256":  "73D9C7F833E0CC3BC57531C964654626926B2072CAC30689D4D3C945BC7EE97E",
+        "mtimeUtc":  "2026-12-19T23:47:39.5733673Z"
+    },
+    {
+        "path":  "backend\\tests\\test_api.py",
+        "length":  49649,
+        "sha256":  "A54CC6B46C45A16202125B9F108082116F9E48E11BF9CE571732F3FC22FB6B2F",
+        "mtimeUtc":  "2026-12-20T03:52:35.5149964Z"
+    },
+    {
+        "path":  "ElderCare\\AGENTS.md",
+        "length":  4060,
+        "sha256":  "BAC62005E7E98633C9CDABE48474C988A0535F2262FBBA6266947C8A6016C5EF",
+        "mtimeUtc":  "2026-12-19T11:29:20.0561571Z"
+    },
+    {
+        "path":  "ElderCare\\contract\\openapi.draft.json",
+        "length":  23887,
+        "sha256":  "31FB13325267CBAFF0FE42292ED48527BEC284B9D3991B5B913C5EE4DB299BC1",
+        "mtimeUtc":  "2026-12-19T11:12:13.9987034Z"
+    },
+    {
+        "path":  "ElderCare\\ElderCare-Tech-Map.svg",
+        "length":  5810,
+        "sha256":  "57C1F2309561BD1CA6F9E114922C7FED1BF5E9F8A7195283A12ED8F86738B1BD",
+        "mtimeUtc":  "2026-12-19T12:46:30.0670256Z"
+    },
+    {
+        "path":  "ElderCare\\examples\\handover.json",
+        "length":  5048,
+        "sha256":  "EC2B1216B30B6F813B6542EFD20C3190B1C36AD85A8177854E38284C255063E7",
+        "mtimeUtc":  "2026-12-19T11:12:14.0007060Z"
+    },
+    {
+        "path":  "ElderCare\\examples\\today.json",
+        "length":  1237,
+        "sha256":  "47F3C25C98D77459BCC1EB170BC5549EF5C6D884DFFB34009A322E8225E796A5",
+        "mtimeUtc":  "2026-12-19T11:12:14.0007060Z"
+    },
+    {
+        "path":  "ElderCare\\README.md",
+        "length":  5807,
+        "sha256":  "E6DCF5CD18A066B2950B8FC33C06A0AD6B18852644B6504ED9517FDD89CBD7B7",
+        "mtimeUtc":  "2026-12-19T11:29:20.0808544Z"
+    },
+    {
+        "path":  "firestore.rules",
+        "length":  3164,
+        "sha256":  "1B274FC58306F12F6BBD9F49DF3165D2C218C7D74F1F99F6FE19EABF56E8C749",
+        "mtimeUtc":  "2026-12-20T00:15:40.2070769Z"
+    },
+    {
+        "path":  "main.py",
+        "length":  3401,
+        "sha256":  "A39574FA988331E674F64FFC20E716B5225E0D0AB62520E0C3B26566D1755590",
+        "mtimeUtc":  "2026-12-19T14:58:50.5379034Z"
+    },
+    {
+        "path":  "README.md",
+        "length":  1475,
+        "sha256":  "688A1EE12E4994409E832791644E297E540799E2D76641BB5E45E5F17075E29F",
+        "mtimeUtc":  "2026-12-19T12:46:30.1006189Z"
+    },
+    {
+        "path":  "render.yaml",
+        "length":  2180,
+        "sha256":  "35DE61C0B69D031F5E5169653A36C19233EAA8D547E442B3EDB19F6429855310",
+        "mtimeUtc":  "2026-12-20T00:22:22.4952682Z"
+    },
+    {
+        "path":  "verification_artifacts\\live-chatbot-desktop.png",
+        "length":  155727,
+        "sha256":  "91B501722C65BBA94133B805903E0153FC62583CD5005839E4A76D61DFC02721",
+        "mtimeUtc":  "2026-12-20T04:17:25.7589555Z"
+    },
+    {
+        "path":  "verification_artifacts\\live-dashboard-desktop.png",
+        "length":  100149,
+        "sha256":  "B9D31F7021591E4B0D5CAB1294BFE77028E498C1168A0C19A4FD63F41FEECFDB",
+        "mtimeUtc":  "2026-12-20T04:16:43.8411661Z"
+    },
+    {
+        "path":  "verification_artifacts\\live-emergencies-mobile.png",
+        "length":  77474,
+        "sha256":  "D2EAE2A68FFA1AAE2CF19D173305252855CDEF446EB759DF062B970F79EC97AF",
+        "mtimeUtc":  "2026-12-20T04:17:35.1373260Z"
+    },
+    {
+        "path":  "verification_artifacts\\live-emergency-control-center.png",
+        "length":  137327,
+        "sha256":  "B76CE69C599ADCFA991D5F408B6EE572D320CEDDBC63037DB7546BCA97E3FF1B",
+        "mtimeUtc":  "2026-12-20T04:17:58.2595695Z"
+    },
+    {
+        "path":  "verification_artifacts\\live-emergency-overlay.png",
+        "length":  164708,
+        "sha256":  "136ECCFD32053AFDA4765D6EFC2CACF7C0D813B134D7193DCFFD2D62ABD41A9C",
+        "mtimeUtc":  "2026-12-20T04:17:56.6048801Z"
+    },
+    {
+        "path":  "verification_artifacts\\sync-caretaker-dashboard.png",
+        "length":  119245,
+        "sha256":  "427E9ECE9E467841122615955EBC664AFEDA53AFA5014049C514BDE605EFF003",
+        "mtimeUtc":  "2026-12-20T04:18:27.7202405Z"
+    },
+    {
+        "path":  "verification_artifacts\\sync-consumer-dashboard.png",
+        "length":  94053,
+        "sha256":  "4B6047CBE456428B40B3FDAC1991F4F974C0D4E872A25D3E2C686F8EE0070C91",
+        "mtimeUtc":  "2026-12-20T04:18:27.7983081Z"
+    },
+    {
+        "path":  "verification_artifacts\\sync-tomorrow-reschedule.png",
+        "length":  91517,
+        "sha256":  "0470C858B3052A5145FDE88F51C86EA5D9C090981D89C60041F48FFA382DCFE6",
+        "mtimeUtc":  "2026-12-20T04:18:34.4947737Z"
+    },
+    {
+        "path":  "web\\.env.example",
+        "length":  417,
+        "sha256":  "5B8560841B3F4A16365A0CF645DEA0093F36B1FFC2E5207AEC5A84A0FDBC875E",
+        "mtimeUtc":  "2026-12-19T23:15:31.6126450Z"
+    },
+    {
+        "path":  "web\\.env.local",
+        "length":  598,
+        "sha256":  "CEC0EA38DAAF1681803790A1C3571C2A171B54EC24CADA0745896B710298D5F5",
+        "mtimeUtc":  "2026-12-20T03:16:13.7428637Z"
+    },
+    {
+        "path":  "web\\.env.production.example",
+        "length":  418,
+        "sha256":  "0A089C507F3868CDD222212B55CE7265750D2863FB7CA88CFD8B7C88EBD9FC2E",
+        "mtimeUtc":  "2026-12-20T03:48:29.0816299Z"
+    },
+    {
+        "path":  "web\\.gitignore",
+        "length":  215,
+        "sha256":  "C04A72E4F7994E37ABD4A9F80053CC03F16783EDFE0A1C227B53D4B5ABE63C20",
+        "mtimeUtc":  "2026-12-19T14:58:50.5328882Z"
+    },
+    {
+        "path":  "web\\e2e\\app.spec.ts",
+        "length":  11232,
+        "sha256":  "683B605204CADF1E7A92AC2C1393097735AD251274C6161BDAECA538FA19C460",
+        "mtimeUtc":  "2026-12-19T23:22:18.8573535Z"
+    },
+    {
+        "path":  "web\\e2e\\live.spec.ts",
+        "length":  38083,
+        "sha256":  "32FE4714C13B4C68F0D87035DF6C73F35304A782D6ABE32A7698C3D1BE9F7EE9",
+        "mtimeUtc":  "2026-12-20T04:11:13.0033258Z"
+    },
+    {
+        "path":  "web\\eslint.config.js",
+        "length":  831,
+        "sha256":  "DA173CA6E26201BF10D50B33AD3963EEECF019E3EA29D2F72BF931BE7AE2089E",
+        "mtimeUtc":  "2026-12-19T11:12:14.0450670Z"
+    },
+    {
+        "path":  "web\\index.html",
+        "length":  583,
+        "sha256":  "6DCCA97C0D9A4C3EFCFC9F4719929AF64A4298C1C167BC1A9562FB20B3FF02D7",
+        "mtimeUtc":  "2026-12-19T14:06:48.5285876Z"
+    },
+    {
+        "path":  "web\\package.json",
+        "length":  2106,
+        "sha256":  "8ABD682B40215298B90683BFBC2199A12D1BE9FB8E55913CD78F81BCCFFCAB97",
+        "mtimeUtc":  "2026-12-19T23:52:12.5795828Z"
+    },
+    {
+        "path":  "web\\package-lock.json",
+        "length":  305259,
+        "sha256":  "04108DC361398430533E089CF21C073280783945228AB1127FE289C9A0E82A6E",
+        "mtimeUtc":  "2026-12-19T11:12:14.0481007Z"
+    },
+    {
+        "path":  "web\\playwright.config.ts",
+        "length":  756,
+        "sha256":  "0E9FC0F174ED7D6A2E9375F488536C435498FFB71BF701D6B62F4BD4EFDD0DB3",
+        "mtimeUtc":  "2026-12-19T23:52:12.5965174Z"
+    },
+    {
+        "path":  "web\\playwright.live.config.ts",
+        "length":  561,
+        "sha256":  "65AA9F865319DAD8D067757F8A284DD7B7EE48E3D3658388CC94F63AF58A0E39",
+        "mtimeUtc":  "2026-12-19T23:54:30.1103098Z"
+    },
+    {
+        "path":  "web\\public\\caresetu-logo.jpg",
+        "length":  358843,
+        "sha256":  "BFF3308B6C47A2F5775214DE6BC53145EC1BF7663B87B7F0B09F5BE6082FDBCC",
+        "mtimeUtc":  "2026-12-19T13:15:57.9149524Z"
+    },
+    {
+        "path":  "web\\public\\favicon.svg",
+        "length":  9522,
+        "sha256":  "61BC9A161DE58248288E6905425D7180F0624C2865007B97D763FDAC12043A66",
+        "mtimeUtc":  "2026-12-19T11:12:14.0500650Z"
+    },
+    {
+        "path":  "web\\public\\firebase-messaging-sw.js",
+        "length":  1778,
+        "sha256":  "71496CB2720567373BB3F9E08ACB56614B428A9AAAEE8F9C2B99707F9C7E9425",
+        "mtimeUtc":  "2026-12-19T14:58:50.9396404Z"
+    },
+    {
+        "path":  "web\\public\\icons.svg",
+        "length":  5055,
+        "sha256":  "7CA2D67C9C3AEBF50CDC8709EE8AACF8CDB8CC7EA6325EA94939CAEF5DA1C53D",
+        "mtimeUtc":  "2026-12-19T11:12:14.0510658Z"
+    },
+    {
+        "path":  "web\\public\\mockServiceWorker.js",
+        "length":  21105,
+        "sha256":  "4213A61EF0BC0E1D8E08E1E8B74BCB5CE83FDF041FED7DE30DB8E6509945F8CA",
+        "mtimeUtc":  "2026-12-19T11:12:14.0520646Z"
+    },
+    {
+        "path":  "web\\src\\__tests__\\handoverWorkflow.test.tsx",
+        "length":  24330,
+        "sha256":  "C75AE6E964277B7CB835E22AFAEC037BFF722624427868AED6C072F791AFC8F2",
+        "mtimeUtc":  "2026-12-20T03:56:27.2614539Z"
+    },
+    {
+        "path":  "web\\src\\api\\client.ts",
+        "length":  19118,
+        "sha256":  "B8D32317E2DF6EEB01EABC8CB603E4B606670DAAFA0356B08D6EF3ACDDA8DEDB",
+        "mtimeUtc":  "2026-12-20T03:53:44.1949738Z"
+    },
+    {
+        "path":  "web\\src\\api\\config.ts",
+        "length":  1132,
+        "sha256":  "FD018DBAFD5971FE71E2A4893A04A1C62A1F1133B16CF033FE34EB561813351A",
+        "mtimeUtc":  "2026-12-20T01:27:23.8505596Z"
+    },
+    {
+        "path":  "web\\src\\api\\schema.d.ts",
+        "length":  150262,
+        "sha256":  "71688551E7DCAB40B5299B5533F8D748A3A0394CC64CECEA0C1D15923A945603",
+        "mtimeUtc":  "2026-12-20T03:53:21.2710396Z"
+    },
+    {
+        "path":  "web\\src\\App.tsx",
+        "length":  7320,
+        "sha256":  "72DADC88014BB24E228D4296C5716393F180DB1327EF1ACC79409395E4EB789A",
+        "mtimeUtc":  "2026-12-19T15:27:22.4582841Z"
+    },
+    {
+        "path":  "web\\src\\components\\shared\\CareSetuLogo.tsx",
+        "length":  635,
+        "sha256":  "8BE6D203B5221E3D03C45D956C8E70E7608E3FC14389126742B4B61C1EEAF1E0",
+        "mtimeUtc":  "2026-12-19T14:07:06.9840425Z"
+    },
+    {
+        "path":  "web\\src\\components\\shared\\DemoActorBar.tsx",
+        "length":  5006,
+        "sha256":  "4FA6E80E952F0EB06B4E1B93F0EE76802FE5E9F21040A95E6C69874F9381C775",
+        "mtimeUtc":  "2026-12-19T14:01:07.4332934Z"
+    },
+    {
+        "path":  "web\\src\\components\\shared\\LanguageSwitcher.tsx",
+        "length":  1043,
+        "sha256":  "FDB50727FC4DB48220D75F53E322B144E42C7C23AE0AB589EB0AC5CB98BE81F2",
+        "mtimeUtc":  "2026-12-19T11:37:01.3556308Z"
+    },
+    {
+        "path":  "web\\src\\components\\shared\\LastUpdatedBar.tsx",
+        "length":  2202,
+        "sha256":  "EA76936CC88F1713814AA9A8B99A12B53D1685AE89BA38F4DC40E9D254B43335",
+        "mtimeUtc":  "2026-12-19T11:37:01.4251202Z"
+    },
+    {
+        "path":  "web\\src\\components\\shared\\StatusBadge.tsx",
+        "length":  1280,
+        "sha256":  "2478C031B503DD1598C6B5040A1AC36887453AFAB3B8BE18933563C6663AB428",
+        "mtimeUtc":  "2026-12-19T11:37:01.3937717Z"
+    },
+    {
+        "path":  "web\\src\\components\\shared\\ThemeToggle.tsx",
+        "length":  970,
+        "sha256":  "B6E2A4CB611BFCF178D674F928CD8105A300E4F5A85B06513BDD6E41B812FDD2",
+        "mtimeUtc":  "2026-12-19T11:12:14.1683812Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Badge.tsx",
+        "length":  1170,
+        "sha256":  "A6583B5B6A5C775240548E440149F8E7DEBE54A6766A9B14BF7DB54DE55EA5F4",
+        "mtimeUtc":  "2026-12-19T13:49:26.8615466Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Button.tsx",
+        "length":  2849,
+        "sha256":  "0B61348E74A9A1AC358AF32E307DEEEB750A60230ED2D9C201DB2C9AFAE585DA",
+        "mtimeUtc":  "2026-12-19T11:38:24.9423081Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Card.tsx",
+        "length":  1518,
+        "sha256":  "5A88455A2C833775FC2F44FC499839B756401D768CD4D408026E3BD29E0742D5",
+        "mtimeUtc":  "2026-12-19T13:49:26.8235780Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Container.tsx",
+        "length":  577,
+        "sha256":  "D048CD31F99E15642FEC5112B79872DD60DE3556A5DB283F6F2B256480FABAE7",
+        "mtimeUtc":  "2026-12-19T11:12:14.1723821Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\ErrorBoundary.tsx",
+        "length":  1863,
+        "sha256":  "9032DE396EB88183EEFDC664D286E7D9D604510AE3D61ABF1BD431FFBE0E8268",
+        "mtimeUtc":  "2026-12-19T11:12:14.1733829Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Input.tsx",
+        "length":  1008,
+        "sha256":  "C94DF0F70A8866AA6185CCB776FC41BAA915D562ABD0B7B07608045173883573",
+        "mtimeUtc":  "2026-12-19T11:12:14.1743837Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Label.tsx",
+        "length":  321,
+        "sha256":  "131634BA3E48D1A62EE4CB7D574EC1AAB7EE6B8D022D7F34CDA32424D1DF0B88",
+        "mtimeUtc":  "2026-12-19T11:12:14.1743837Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Modal.tsx",
+        "length":  2095,
+        "sha256":  "D39E456840F4FE2277A5A2B5ABEB8E6F68EC1FA2ADB93C7A3AAA1A276A4D8402",
+        "mtimeUtc":  "2026-12-19T11:12:14.1753818Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\Skeleton.tsx",
+        "length":  377,
+        "sha256":  "7AE14D9A72C65FA577E29C52F0F0797B4E8FDB2E1AADBF7160E2DCB852CFDB4F",
+        "mtimeUtc":  "2026-12-19T11:12:14.1763814Z"
+    },
+    {
+        "path":  "web\\src\\components\\ui\\ToastViewport.tsx",
+        "length":  2847,
+        "sha256":  "F69CC1507C350CF10F95BCF60A6731722731278B4D9537D908DE88A51D40683E",
+        "mtimeUtc":  "2026-12-19T11:12:14.1763814Z"
+    },
+    {
+        "path":  "web\\src\\features\\ai\\HealthAssistantWidget.tsx",
+        "length":  20912,
+        "sha256":  "ABF27C6EB4D4A3090CFFAA0A5166DC1BC8424B17E8AEBB2760F759B4FC7378A2",
+        "mtimeUtc":  "2026-12-19T23:54:18.6199896Z"
+    },
+    {
+        "path":  "web\\src\\features\\ai\\WellnessDiaryPage.tsx",
+        "length":  7510,
+        "sha256":  "D7054971EB84048317EDD49961E2868540F10121B9A64F01A610A269427F8B0E",
+        "mtimeUtc":  "2026-12-19T11:24:23.7488037Z"
+    },
+    {
+        "path":  "web\\src\\features\\analytics\\AdherenceChart.tsx",
+        "length":  2974,
+        "sha256":  "B1D351186CDF3E7BBFD7605F76AD048E3040C20F123DB12A20DC421553C75548",
+        "mtimeUtc":  "2026-12-19T14:01:07.3980913Z"
+    },
+    {
+        "path":  "web\\src\\features\\auth\\AuthPortalCard.tsx",
+        "length":  21489,
+        "sha256":  "723A3F3E3E7B37673190ADCAE6FC2977EB7FB7E85C28868C6DADE5DC90DCFE2B",
+        "mtimeUtc":  "2026-12-20T03:54:43.2906663Z"
+    },
+    {
+        "path":  "web\\src\\features\\auth\\AuthProvider.tsx",
+        "length":  5888,
+        "sha256":  "4470415AEE8D5B229E4DD078D7ECB800FC3EC104ADD1FC40192D4E7C480A08B0",
+        "mtimeUtc":  "2026-12-20T03:53:44.2258783Z"
+    },
+    {
+        "path":  "web\\src\\features\\auth\\CaretakerGate.tsx",
+        "length":  4149,
+        "sha256":  "04638EBD67A2F69F3250789312E7E906C444062D8E62007F786A00C684F72D47",
+        "mtimeUtc":  "2026-12-19T23:54:01.1359001Z"
+    },
+    {
+        "path":  "web\\src\\features\\auth\\RoleGuard.tsx",
+        "length":  2443,
+        "sha256":  "1BB26D241EE58A47D2B596CD72F1751B0B2F731DF852A2E1A0B236E540E97365",
+        "mtimeUtc":  "2026-12-19T15:25:58.0312096Z"
+    },
+    {
+        "path":  "web\\src\\features\\auth\\useAuth.ts",
+        "length":  872,
+        "sha256":  "6A9763645FBFE12797656B520AEEEEEBAAE5810E3C94EEF3677AFB10715ED69E",
+        "mtimeUtc":  "2026-12-19T15:25:57.8350291Z"
+    },
+    {
+        "path":  "web\\src\\features\\caregiver\\DashboardPage.tsx",
+        "length":  24943,
+        "sha256":  "891E6A755B9120DD308E13D9C7B184BCABCB3B7E001BA7F034AD8C589B1C4FF5",
+        "mtimeUtc":  "2026-12-20T03:56:02.0866467Z"
+    },
+    {
+        "path":  "web\\src\\features\\caregiver\\HandoversView.tsx",
+        "length":  9978,
+        "sha256":  "8A4D561DB88FD6464741E369974FCCBFAD4B04DB17DFAA0585851C462CE1666D",
+        "mtimeUtc":  "2026-12-19T13:50:07.2663706Z"
+    },
+    {
+        "path":  "web\\src\\features\\caregiver\\SchedulePage.tsx",
+        "length":  18975,
+        "sha256":  "4491353C208CA59081B96BBC7E9E630FD7CE2C0CD40DC4AB71196198B6C6B23A",
+        "mtimeUtc":  "2026-12-20T03:55:25.5354314Z"
+    },
+    {
+        "path":  "web\\src\\features\\caregiver\\TodayView.tsx",
+        "length":  11267,
+        "sha256":  "953580AFCD2885853172D36AEC4E5E22B3C184C18A14A853290F080C6885099A",
+        "mtimeUtc":  "2026-12-20T03:56:02.1270160Z"
+    },
+    {
+        "path":  "web\\src\\features\\elder\\MyDayView.tsx",
+        "length":  22696,
+        "sha256":  "83DAE6AF0AB62B6376CFDA7EED30C251AE0F7A8DE7329C2DF8CCB6625AA6AB51",
+        "mtimeUtc":  "2026-12-20T03:56:02.0380116Z"
+    },
+    {
+        "path":  "web\\src\\features\\family\\FamilyHubPage.tsx",
+        "length":  10019,
+        "sha256":  "4299546DAAC76097FB79BAFCBED13DF0ECB08A739477C151E6A0F8828E92B548",
+        "mtimeUtc":  "2026-12-20T03:57:25.9607127Z"
+    },
+    {
+        "path":  "web\\src\\features\\family\\HistoryPage.tsx",
+        "length":  3601,
+        "sha256":  "D6CB0BF89F6D7A27DDF6EE3DC135101B69257C1BAAC68C93C5235C435DF3430C",
+        "mtimeUtc":  "2026-12-19T11:24:23.7707562Z"
+    },
+    {
+        "path":  "web\\src\\features\\family\\HouseholdSetupCard.tsx",
+        "length":  7988,
+        "sha256":  "BD525965ADC4BC4B0644C1834E0E8551669A5BCFBFA35BEFCE39A3AF517FC3E4",
+        "mtimeUtc":  "2026-12-19T14:44:25.8268618Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\EmergencyAuthoritiesPanel.tsx",
+        "length":  7305,
+        "sha256":  "B5BFA57AE93A7367283FC290EF49AC8B9B5924C870905C59C63B19A311BD4C3B",
+        "mtimeUtc":  "2026-12-19T23:20:01.6072372Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\EmergencyCenterPage.tsx",
+        "length":  29467,
+        "sha256":  "278BA44E1B28AA684EC039CEC93E0896C8A0290033C7D415E7D0DABEC3CE66B2",
+        "mtimeUtc":  "2026-12-19T23:54:01.1045727Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\EmergencyLiveMap.tsx",
+        "length":  14079,
+        "sha256":  "D013ECB8CD045D2AF46A4846CB9E35601FCD4016EF1DDE6F0A978FCAF870538F",
+        "mtimeUtc":  "2026-12-20T01:37:19.4455577Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\EmergencyOverlay.tsx",
+        "length":  17822,
+        "sha256":  "81CB4C63185B7A43C76EA3C4CCF4EFAF9B43D340B24B6EBF39526C5767CB1046",
+        "mtimeUtc":  "2026-12-20T00:51:23.9301662Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\SosPanel.tsx",
+        "length":  4275,
+        "sha256":  "9388871EC204C0D48B985CF868B14E49D8C97DAB5BA699A94DE3311244CDBE7F",
+        "mtimeUtc":  "2026-12-19T14:07:17.8076468Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\useEmergencyAudio.ts",
+        "length":  8715,
+        "sha256":  "FC551D93F73ACCDE5E281D212E7DF862D5EBACE00802B2F6BF382D1B47F627FF",
+        "mtimeUtc":  "2026-12-19T23:28:13.1700493Z"
+    },
+    {
+        "path":  "web\\src\\features\\safety\\useLiveGpsTracker.ts",
+        "length":  9630,
+        "sha256":  "5C98DE531FC098F439B7D4331816E70E1CBC7A492A71F5C0E1544A703026DF25",
+        "mtimeUtc":  "2026-12-20T00:56:12.8285812Z"
+    },
+    {
+        "path":  "web\\src\\features\\system\\DatabaseConsolePage.tsx",
+        "length":  16157,
+        "sha256":  "84F6D995FEA837F031F4E1316DEF8F61A3E0A800B066A5770536B319EB2F479C",
+        "mtimeUtc":  "2026-12-19T23:21:47.2780570Z"
+    },
+    {
+        "path":  "web\\src\\features\\system\\FirebaseStatusWidget.tsx",
+        "length":  4289,
+        "sha256":  "74005DA26995859EBAB023A094021058F8658B63061C867D6167D40CD56C69D7",
+        "mtimeUtc":  "2026-12-19T13:49:26.9402676Z"
+    },
+    {
+        "path":  "web\\src\\features\\tasks\\TaskDetailModal.tsx",
+        "length":  21597,
+        "sha256":  "17A0084B130FEF70A04B58FB41F626F6F8A8C6866A48EBFE00E139B28FEC9C9D",
+        "mtimeUtc":  "2026-12-20T03:58:05.0164734Z"
+    },
+    {
+        "path":  "web\\src\\features\\tasks\\useTodayPlan.ts",
+        "length":  19956,
+        "sha256":  "4B048BB3E27C9CFB772E759C2BED67E3D6D09FE6F51907E7A1F2A3C2BF0B3CA3",
+        "mtimeUtc":  "2026-12-20T03:54:01.8670581Z"
+    },
+    {
+        "path":  "web\\src\\hooks\\useIndiaClock.ts",
+        "length":  9303,
+        "sha256":  "24022272D11255F09304D6CC93F1ECECF569F48E14348D8AD79F10FEBF587505",
+        "mtimeUtc":  "2026-12-20T03:53:44.2946154Z"
+    },
+    {
+        "path":  "web\\src\\hooks\\useOnlineStatus.ts",
+        "length":  638,
+        "sha256":  "E5F7C3E94A1301962ACAD63EAC3194B2ECAEADC557EF4992CF157FC207A05DFE",
+        "mtimeUtc":  "2026-12-19T11:12:14.0986832Z"
+    },
+    {
+        "path":  "web\\src\\hooks\\useSpeechToText.ts",
+        "length":  4584,
+        "sha256":  "A70B3BAC413D6DBA502CCFF205E88C29BDE8DE6D63C7BEB2A4D998E0AE95B03C",
+        "mtimeUtc":  "2026-12-19T13:35:04.4225475Z"
+    },
+    {
+        "path":  "web\\src\\hooks\\useTheme.ts",
+        "length":  632,
+        "sha256":  "6E2F516340180547B2E2248FECA283C7921A219CD230398233C73E2AF7B113A2",
+        "mtimeUtc":  "2026-12-19T11:12:14.0997173Z"
+    },
+    {
+        "path":  "web\\src\\i18n\\translations.ts",
+        "length":  35109,
+        "sha256":  "B22934380041256B1FCAC0B49A24DDE8EB3B5B6E72F67641F468104FA60FCFA5",
+        "mtimeUtc":  "2026-12-19T14:06:48.5888592Z"
+    },
+    {
+        "path":  "web\\src\\i18n\\useI18n.ts",
+        "length":  368,
+        "sha256":  "678F8E8E9DF4F338A514DD2357E3C404807F37B808B6BA947E015FDFEE10058A",
+        "mtimeUtc":  "2026-12-19T11:36:32.4922124Z"
+    },
+    {
+        "path":  "web\\src\\layouts\\AppLayout.tsx",
+        "length":  14143,
+        "sha256":  "269709B67B15E81CA95D115A9183D8B3D3998D3AC848B3384EA6DD4F74A9780E",
+        "mtimeUtc":  "2026-12-20T00:37:02.2319136Z"
+    },
+    {
+        "path":  "web\\src\\main.tsx",
+        "length":  575,
+        "sha256":  "A2E576BA8B19EB17EB684EC4DD0BF3475332B54379482F826A2C33CE047AE4A5",
+        "mtimeUtc":  "2026-12-19T11:12:14.2553967Z"
+    },
+    {
+        "path":  "web\\src\\mocks\\browser.ts",
+        "length":  135,
+        "sha256":  "6EFC0DDF57AB121C027386D4447B61F877CDE7265328D19DAC5EACD2DD713D34",
+        "mtimeUtc":  "2026-12-19T11:12:14.1007250Z"
+    },
+    {
+        "path":  "web\\src\\mocks\\handlers.ts",
+        "length":  35694,
+        "sha256":  "978A273CBC63B12B624C93477AF3BEB48F2B94CFBCDD4D8F428F21C0F0B9A4F9",
+        "mtimeUtc":  "2026-12-20T03:56:27.2243377Z"
+    },
+    {
+        "path":  "web\\src\\mocks\\state.ts",
+        "length":  26770,
+        "sha256":  "171C86F668916B8148B87B673D620D1087D54C2FDCF747B8E0FF1294ED5283A8",
+        "mtimeUtc":  "2026-12-20T03:56:58.4766028Z"
+    },
+    {
+        "path":  "web\\src\\pages\\OnboardingPage.tsx",
+        "length":  149,
+        "sha256":  "D560931E9F3C22DEC9050591A7642B723109B1961244233F738C80D673CB5957",
+        "mtimeUtc":  "2026-12-19T13:00:59.3733812Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\CaregiverAuthPage.tsx",
+        "length":  1461,
+        "sha256":  "A318BE9AF660190C6082B7F08306D6856649AE48DA0E8BF20217FA334E43F203",
+        "mtimeUtc":  "2026-12-19T15:26:41.6054572Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\ConsumerPortalPage.tsx",
+        "length":  407,
+        "sha256":  "8319D0469DB9682C94400EB4F4AEC8DF978BABDF6F965CCF4B57FFDB6438AA8F",
+        "mtimeUtc":  "2026-12-20T03:54:43.3578593Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\ElderAuthPage.tsx",
+        "length":  1446,
+        "sha256":  "F3EE8C517D68FA4CA72DBC4FFFEB86624B046860D9851E9A3C051B6EBC4F8EB9",
+        "mtimeUtc":  "2026-12-19T15:26:41.5658536Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\LandingPage.tsx",
+        "length":  7051,
+        "sha256":  "36694A6A304B5F33E5ED434A0C956D7510A2FD5BC7E66C0EAC98E9841BAF6A98",
+        "mtimeUtc":  "2026-12-19T15:26:41.7472539Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\LoginPage.tsx",
+        "length":  3646,
+        "sha256":  "1F8C964644F42A7DA61E790150FBAAE9433C5A10A646D877BF644F4ED2136A95",
+        "mtimeUtc":  "2026-12-19T15:26:41.6443145Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\NotFoundPage.tsx",
+        "length":  1372,
+        "sha256":  "2E76E2B8150F9CD544D0E7E11086AFEC0B8541588605059C64EB2096E5246FAC",
+        "mtimeUtc":  "2026-12-19T11:37:25.0727792Z"
+    },
+    {
+        "path":  "web\\src\\pages\\public\\RegisterPage.tsx",
+        "length":  3115,
+        "sha256":  "82AB27B2DC7C8532364400C99AF75560CFD69FEADCFC2FA52716172776B48EAD",
+        "mtimeUtc":  "2026-12-19T15:26:41.6856166Z"
+    },
+    {
+        "path":  "web\\src\\pages\\SettingsPage.tsx",
+        "length":  3808,
+        "sha256":  "0F1134CBFDC3AD71C4C49C8CED18EFF726FFB371FD31030EE5B8964241FC7530",
+        "mtimeUtc":  "2026-12-19T11:37:25.0285106Z"
+    },
+    {
+        "path":  "web\\src\\pages\\ShowcasePage.tsx",
+        "length":  7419,
+        "sha256":  "C4F50C59CE31819B233A05405FDA641017CF3A8E29826F36587A3D5D7DE7F1BD",
+        "mtimeUtc":  "2026-12-19T14:07:27.6391412Z"
+    },
+    {
+        "path":  "web\\src\\services\\firebase\\auth.ts",
+        "length":  1911,
+        "sha256":  "41D4E09BDDBA3B34FC52B58AEB90B6A04D1EFEA849F5F7EE19A40BFA6F1472C5",
+        "mtimeUtc":  "2026-12-19T11:12:14.1037231Z"
+    },
+    {
+        "path":  "web\\src\\services\\firebase\\config.ts",
+        "length":  1652,
+        "sha256":  "DE4FC0C08BC2B83AC555BDB18553EFDB0EE2FE6009F9CAD2CF6A49248DBBC275",
+        "mtimeUtc":  "2026-12-20T01:26:27.1373620Z"
+    },
+    {
+        "path":  "web\\src\\services\\firebase\\messaging.ts",
+        "length":  5146,
+        "sha256":  "71E330DAE2851B07AB3699661CBE6FDF7474461B7E55422E72D007432D60A784",
+        "mtimeUtc":  "2026-12-20T01:25:13.4212046Z"
+    },
+    {
+        "path":  "web\\src\\stores\\uiStore.ts",
+        "length":  6953,
+        "sha256":  "29E25C27ADD0A5CC80AC3D5B91FC6533B2928CC27878F39BC3FB08D701A9B0A6",
+        "mtimeUtc":  "2026-12-20T03:54:01.9021547Z"
+    },
+    {
+        "path":  "web\\src\\styles\\index.css",
+        "length":  984,
+        "sha256":  "0BB36E1E834CEE25F4B182816DB7C7B558C128D3D2CC0F5F9C7E1F760FB2CF13",
+        "mtimeUtc":  "2026-12-19T14:58:51.1616294Z"
+    },
+    {
+        "path":  "web\\src\\styles\\tokens.css",
+        "length":  1726,
+        "sha256":  "69EC007F9062E114D4324FCEE07D57BF20BD6A1E30E0B44A66D50689AF6986E9",
+        "mtimeUtc":  "2026-12-19T14:58:51.1626680Z"
+    },
+    {
+        "path":  "web\\src\\test\\setup.ts",
+        "length":  1039,
+        "sha256":  "9617B08E812DCD73236FC575074ABB79984B87C03F52F46DF311328FC0C1CF01",
+        "mtimeUtc":  "2026-12-19T14:58:51.1637566Z"
+    },
+    {
+        "path":  "web\\src\\types\\domain.ts",
+        "length":  4299,
+        "sha256":  "59BEEB0FC60F120DABA5DF13BD55E8EDE3AA6876AA5FA421A7203530F5AB7415",
+        "mtimeUtc":  "2026-12-20T03:53:44.1648928Z"
+    },
+    {
+        "path":  "web\\src\\utils\\cn.ts",
+        "length":  175,
+        "sha256":  "4B705C7D7E5C7A2DD73D26AD35E9C0583D3D3655E2A5BE1E67CEA21458F29C01",
+        "mtimeUtc":  "2026-12-19T11:12:14.1087229Z"
+    },
+    {
+        "path":  "web\\src\\utils\\date.ts",
+        "length":  2379,
+        "sha256":  "3D7D90A110D2C7D77985C4F09075BDE5FFAD01B7AE37AB4B41CF79618621646A",
+        "mtimeUtc":  "2026-12-19T17:12:58.3590905Z"
+    },
+    {
+        "path":  "web\\tsconfig.app.json",
+        "length":  878,
+        "sha256":  "5FC5B0000D3DAC29B7D576F5D61A43084678BB1D785A2F94593965F1D490D686",
+        "mtimeUtc":  "2026-12-19T11:12:14.0530649Z"
+    },
+    {
+        "path":  "web\\tsconfig.json",
+        "length":  126,
+        "sha256":  "AD28D132EE48D6E23917CF5827CACE785D0FC01A44CA68B0DDA51CC8C3FD3F52",
+        "mtimeUtc":  "2026-12-19T11:12:14.0540647Z"
+    },
+    {
+        "path":  "web\\tsconfig.node.json",
+        "length":  581,
+        "sha256":  "A9E6C7F6FD3EC455A6FE1D4FBB83091E774B62FE116008AB6D8C5E1E88AF4629",
+        "mtimeUtc":  "2026-12-19T11:12:14.0540647Z"
+    },
+    {
+        "path":  "web\\vite.config.ts",
+        "length":  866,
+        "sha256":  "5D55FEB6A6D63B3C8065324F46780632332CA10C1915FCAE2313484C4AA56ED8",
+        "mtimeUtc":  "2026-12-19T11:19:24.2859274Z"
+    },
+    {
+        "path":  "web\\vitest.config.ts",
+        "length":  540,
+        "sha256":  "1DA25348F7BD3D1527EAF00528C3DB402E5172140E751FDA754165E7A6C31FEF",
+        "mtimeUtc":  "2026-12-19T11:12:14.0550652Z"
+    }
+]
